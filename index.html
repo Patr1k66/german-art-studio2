@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Портфолио студии German-ART в Санкт-Петербурге. Аэрография на автомобилях, мотоциклах и в интерьерах. Художник Герман Баранов.">
+  <title>German-ART — Студия аэрографии в Санкт-Петербурге</title>
+  <link rel="preload" href="assets/Oswald.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/tiger.webp" as="image">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.4 2.4a15 15 0 0 0 6 6L16 14l5 2v3c0 1.3-1.1 2.2-2.4 2C10 20 4 14 3 5.4 2.8 4 3.8 3 5 3Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <main>
+    <section class="ts-feature" id="home" aria-label="Избранные работы">
+      <div class="backdrop">
+        <img class="active" src="assets/tiger.webp" fetchpriority="high" alt="Визуализация росписи «Тигр» на капоте KIA">
+        <img src="assets/sea.webp" fetchpriority="low" alt="Визуализация морского пейзажа на дверях BMW X7" aria-hidden="true">
+        <img src="assets/silver.webp" fetchpriority="low" alt="Визуализация росписи бака Harley-Davidson" aria-hidden="true">
+      </div>
+      <header class="wrap">
+        <a class="brand" href="#home" aria-label="German-ART">GERMAN<span>-ART</span></a>
+        <button class="menu-toggle" aria-label="Меню" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+        <nav id="nav" aria-label="Основное меню">
+          <a href="#works">Галерея</a><a href="#studio">О студии</a><a href="#process">Этапы работы</a><a href="#awards">Награды</a><a href="#contacts">Контакты</a>
+        </nav>
+        <a class="call" href="tel:+79213520409" aria-label="Позвонить +7 921 352-04-09"><svg><use href="#phone"/></svg><span>+7 921 352-04-09</span></a>
+        
+      </header>
+      <div class="intro wrap">
+        <p class="city"><svg><use href="#pin"/></svg>Санкт-Петербург</p>
+        <h1>Студия<br>аэрографии
+          <svg class="paint" viewBox="0 0 540 36" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M6 22Q192 -1 493 6L464 8 536 9 455 12 490 13Q290 12 13 32L34 28 3 29 9 26 0 26 64 18Z"/>
+            <path d="M14 18Q170 0 405 3Q187 5 14 18M50 33Q189 18 505 14Q246 22 50 33M175 12L214 7 534 7 301 8ZM16 34L89 27 24 34Z"/>
+          </svg>
+        </h1>
+        <p class="lead">Авторская роспись автомобилей,<br>мотоциклов и интерьеров</p>
+        <a class="ts-button" href="#works">Смотреть работы <svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="bar wrap">
+        <div class="arrows">
+          <button class="circle" id="prev" aria-label="Предыдущая работа"><svg class="left"><use href="#arrow"/></svg></button>
+          <button class="circle" id="next" aria-label="Следующая работа"><svg><use href="#arrow"/></svg></button>
+          <span id="current">01</span><span class="meter"></span><span class="total">03</span>
+        </div>
+        <button class="featured" aria-haspopup="dialog"><span aria-live="polite" id="feature-name">KIA «Тигр»</span><small>Фото проекта <svg class="diagonal"><use href="#arrow"/></svg></small></button>
+        <div class="thumbs" role="group" aria-label="Выбрать обложку">
+          <button aria-pressed="true" aria-label="KIA «Тигр»"><img src="assets/1568672389_409e.jpg" alt=""></button>
+          <button aria-pressed="false" aria-label="BMW X7 «Морская»"><img src="assets/1622153897_f6cd.jpg" alt=""></button>
+          <button aria-pressed="false" aria-label="Harley-Davidson «Silver»"><img src="assets/1472335396_cefe.jpg" alt=""></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="works">
+      <div class="gallery-head">
+        <h2>Галерея работ</h2>
+        <div class="filters" role="group" aria-label="Направление">
+          <button data-filter="all" aria-pressed="true">Все работы</button>
+          <button data-filter="aerocar" aria-pressed="false">Автомобили</button>
+          <button data-filter="aeromoto" aria-pressed="false">Мотоциклы</button>
+          <button data-filter="interior" aria-pressed="false">Интерьеры</button>
+        </div>
+      </div>
+      <div id="gallery"></div>
+      <button class="outline" id="more">Показать ещё <span aria-hidden="true">+</span></button>
+      <noscript><a href="https://www.german-art.ru/catalog">Открыть галерею German-ART</a></noscript>
+    </section>
+    <section class="light" id="studio">
+      <div class="wrap section about">
+        <h2>О студии</h2>
+        <div><p class="large">В German-ART вы работаете напрямую с художником, от первого разговора до последнего слоя лака.</p>
+        <p>У каждого мастера своя специализация. Один сюжет требует точного сходства с портретом, другой строится на цвете и движении линий. Для каждой работы художники создают новый эскиз.</p></div>
+        <figure><img loading="lazy" src="assets/german.jpg" alt="Портрет Германа Баранова"><figcaption>Герман Баранов<small>Художник и основатель студии</small></figcaption></figure>
+      </div>
+    </section>
+    <section class="detail" aria-labelledby="detail-title">
+      <img src="assets/1568672388_85f6.jpg" loading="lazy" alt="Глаза тигра на капоте KIA крупным планом">
+      <div class="wrap"><h2 id="detail-title">«Тигр» в деталях</h2>
+      <button class="outline" id="tiger" aria-haspopup="dialog"><svg><use href="#expand"/></svg>Смотреть серию</button></div>
+    </section>
+    <section class="wrap section split" id="process">
+      <div><h2>Этапы работы</h2><img class="atelier" src="assets/workshop.jpg" alt="Подготовка оборудования в автоцентре" loading="lazy"></div>
+      <div class="steps">
+        <article><h3>Сюжет и эскиз</h3><p>Обсудите с художником идею, стиль и цвета. На эскизе вы увидите, как рисунок ложится на изгибы кузова и где пройдут стыки дверей.</p></article>
+        <article><h3>Подготовка кузова</h3><p>Специалисты автоцентра «7 мастеров» готовят поверхность под роспись. Если кузову нужен ремонт, его выполняют до начала работы художника.</p></article>
+        <article><h3>Роспись и лак</h3><p>За работой можно наблюдать в студии или по фотографиям. Пока мастера не покрыли рисунок лаком, вы можете обсудить с художником изменения.</p></article>
+      </div>
+    </section>
+    <section id="awards" class="light">
+      <div class="wrap section">
+        <h2>Награды студии</h2>
+        <article><h3>Nord Race 2</h3><p>Honda Civic «Мастер и Маргарита»</p><strong>Три награды</strong></article>
+        <article><h3>Кубок Санкт-Петербурга Air Brush</h3><p>Chevrolet Trail Blazer</p><strong>Главный приз и кубок за глубину проработки образа</strong></article>
+        <article><h3>Новгородский автомобильный фестиваль</h3><p>Chevrolet Trail Blazer</p><strong>Главный приз</strong></article>
+      </div>
+    </section>
+    <section class="wrap section split">
+      <h2>Частые вопросы</h2>
+      <div>
+        <details><summary>Как узнать стоимость аэрографии?</summary><p>Позвоните художнику по номеру <a href="tel:+79213520409">+7 921 352-04-09</a>, чтобы обсудить замысел и узнать цену.</p></details>
+        <details><summary>Можно прийти без готовой идеи?</summary><p>Да. Расскажите, какие сюжеты и цвета вам нравятся. Художник предложит варианты с учётом формы автомобиля.</p></details>
+        <details><summary>Можно повторить работу из галереи?</summary><p>Студия не копирует чужие рисунки и не повторяет собственные. Покажите, что вам понравилось в работе, чтобы художник мог предложить свой сюжет.</p></details>
+        <details><summary>Что делать, если рисунок повреждён?</summary><p>Студия рекомендует обратиться к автору росписи. Он знает, в какой технике выполнен рисунок и какие краски использовались.</p></details>
+      </div>
+    </section>
+    <section id="contacts">
+      <div class="wrap section split">
+        <div><h2>Контакты</h2><p>Перед визитом позвоните в студию.</p>
+          <a class="phone" href="tel:+79213520409">+7 921 352-04-09</a><a href="mailto:gerbar@mail.ru">gerbar@mail.ru</a>
+        </div>
+        <address>Санкт-Петербург, Приморский район<br>ул. Оптиков, д. 4, корпус 501, лит. Б<br>Заезд с ул. Мебельной
+          <p>Ежедневно с 9:00 до 21:00</p>
+          <button id="map" aria-haspopup="dialog"><svg><use href="#pin"/></svg>Схема проезда</button>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#home">GERMAN<span>-ART</span></a><p>Концепт сайта по материалам <a href="https://www.german-art.ru/">German-ART</a>.<br>Обложки созданы с помощью ИИ по фото студии. В галерее — оригиналы.</p>
+    <a class="circle" href="#home" aria-label="Наверх"><svg class="up"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="viewer-title">
+    <div class="view-head"><h3 id="viewer-title"></h3><button class="circle" id="close" aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button></div>
+    <div class="stage"><img id="viewer-image" alt=""></div>
+    <div class="view-controls"><button class="circle" id="back" aria-label="Предыдущее фото"><svg class="left"><use href="#arrow"/></svg></button>
+      <span id="position" aria-live="polite"></span>
+      <button class="circle" id="forward" aria-label="Следующее фото"><svg><use href="#arrow"/></svg></button></div>
+  </dialog>
+</body>
+</html>
